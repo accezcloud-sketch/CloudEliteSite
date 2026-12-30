@@ -77,12 +77,12 @@ body {
 
 /* Arabic font override */
 .font-arabic {
-  font-family: var(--font-arabic), system-ui, sans-serif;
+  font-family: var(--font-arabic), var(--font-arabic-latin), system-ui, sans-serif;
 }
 
 .font-arabic .font-display,
 .font-arabic [class*="font-display"] {
-  font-family: var(--font-arabic), Georgia, serif;
+  font-family: var(--font-arabic), var(--font-arabic-latin), Georgia, serif;
 }
 
 /* Scroll animation */
